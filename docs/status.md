@@ -1,1 +1,1 @@
-Current focus: VLSI basics 
+Current focus: Digital design 
